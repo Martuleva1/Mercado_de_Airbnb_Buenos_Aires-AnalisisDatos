@@ -1,0 +1,2 @@
+Podés interactuar con el informe en vivo haciendo clic aquí:
+https://app.powerbi.com/view?r=eyJrIjoiNDQ0YzVjZDctMzIxZC00NzhjLThlYTUtMzZlZTA3NzgxNzA2IiwidCI6IjNlNjU0YjNlLTgwZDEtNDQ0OC1iNWIyLWMyMmYyNzljODBmNyIsImMiOjR9
